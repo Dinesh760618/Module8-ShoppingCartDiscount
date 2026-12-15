@@ -1,0 +1,11 @@
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\bin\Debug\net10.0\ShoppingApp.deps.json
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\bin\Debug\net10.0\ShoppingApp.dll
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\bin\Debug\net10.0\ShoppingApp.pdb
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\obj\Debug\net10.0\ShoppingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\obj\Debug\net10.0\ShoppingApp.AssemblyInfoInputs.cache
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\obj\Debug\net10.0\ShoppingApp.AssemblyInfo.cs
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\obj\Debug\net10.0\ShoppingApp.csproj.CoreCompileInputs.cache
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\obj\Debug\net10.0\ShoppingApp.dll
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\obj\Debug\net10.0\refint\ShoppingApp.dll
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\obj\Debug\net10.0\ShoppingApp.pdb
+C:\Users\venka\Desktop\Modules\Module8_ShoppingCartDiscount\ShoppingApp\obj\Debug\net10.0\ref\ShoppingApp.dll
